@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/showcase/hero-banner.jpg" alt="《一本书入门和精通 Workbuddy》全书免费开源 · 袁六伟 · 台州汇芯" width="100%" />
+<img src="assets/showcase/hero-banner.jpg" alt="《一本书入门和精通 WorkBuddy》全书免费开源 · 袁六伟 · 台州汇芯" width="100%" />
 
-# 《一本书入门和精通 Workbuddy》
+# 《一本书入门和精通 WorkBuddy》
 
-### 一人公司的最佳入门级实战手册 · 132 页全彩图文全书免费开源（附在线章节 + 实战模板）
+### 一人公司的最佳入门级实战手册 · 106 页全彩图文全书免费开源（附在线章节 + 实战模板）
 
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Specification-C8102E?style=flat-square)](https://github.com/sixwei2025/workbuddy-from-zero-to-master)
-[![Book](https://img.shields.io/badge/Full_Book-132_Pages_PDF-18181B?style=flat-square)](book/一本书入门和精通Workbuddy.pdf)
+[![Book](https://img.shields.io/badge/Full_Book-106_Pages_PDF-18181B?style=flat-square)](book/一本书入门和精通WorkBuddy.pdf)
 [![Version](https://img.shields.io/badge/Release-v2.0.0_(2026--12--05)-B45309?style=flat-square)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-059669?style=flat-square)](LICENSE)
 
@@ -18,11 +18,11 @@
 # 方式一：把本书方法论与随书教练装进你的 AI 助手（支持 WorkBuddy / Codex / Antigravity）
 npx skills add sixwei2025/workbuddy-from-zero-to-master
 
-# 方式二：克隆完整电子书（含 132 页 PDF 与 23 篇结构化 Markdown 章节）
+# 方式二：克隆完整电子书（含 106 页 PDF 与 25 篇结构化 Markdown 章节）
 git clone https://github.com/sixwei2025/workbuddy-from-zero-to-master.git
 ```
 
-[📖 下载完整 PDF](book/一本书入门和精通Workbuddy.pdf) · [📚 在线目录直达](#二全书完整目录点击即可在线阅读) · [🧭 五阶路线图](#三全书五阶实战路线图与随书工具箱) · [🧰 仓库目录](#四仓库目录与开源说明) · [🌟 开源生态](#五关于作者与汇芯开源生态矩阵)
+[📖 下载完整 PDF](book/一本书入门和精通WorkBuddy.pdf) · [📚 在线目录直达](#二全书完整目录点击即可在线阅读) · [🧭 五阶路线图](#三全书五阶实战路线图与随书工具箱) · [🧰 仓库目录](#四仓库目录与开源说明) · [🌟 开源生态](#五关于作者与汇芯开源生态矩阵)
 
 </div>
 
@@ -39,7 +39,7 @@ https://github.com/sixwei2025/workbuddy-from-zero-to-master
 
 安装后可以直接问 AI：「**这个技能怎么用？带我用五要素任务卡拆解今天手头的一件工作。**」
 
-- 📥 **离线完整阅读**：点击下载 [《一本书入门和精通 Workbuddy》完整 PDF（132 页 / 8.7MB）](book/一本书入门和精通Workbuddy.pdf)。
+- 📥 **离线完整阅读**：点击下载 [《一本书入门和精通 WorkBuddy》完整 PDF（106 页 / 5.7MB）](book/一本书入门和精通WorkBuddy.pdf)。
 - 🌐 **网页直接阅读**：无需下载大文件，下方目录每章均可点击直接在 GitHub 网页在线阅读。
 
 ---
@@ -48,7 +48,7 @@ https://github.com/sixwei2025/workbuddy-from-zero-to-master
 
 市面上的 AI 教程大多停留在「背几个提示词」或「只展示成功截图，不讲材料、权限和验收」，普通人看完依然不知道明天上班时，手里的会议记录、销售表、课程资料和客户需求能不能稳稳交付。
 
-| 维度 | 传统 AI 工具书 / 碎片教程 | 《一本书入门和精通 Workbuddy》全书做法 |
+| 维度 | 传统 AI 工具书 / 碎片教程 | 《一本书入门和精通 WorkBuddy》全书做法 |
 | :--- | :--- | :--- |
 | **定位边界** | 当成聊天机器人问一句答一句，做完就散 | **当成可交付的「数字工位」，建立任务→复用→自动三阶系统** |
 | **起步门槛** | 满屏概念堆砌，一上来就让你写复杂指令 | **第 1~2 章直接用「目标/材料/边界/交付/验收」五要素任务卡** |
@@ -56,7 +56,7 @@ https://github.com/sixwei2025/workbuddy-from-zero-to-master
 | **实战密度** | 虚构玩具 Demo，换个真实场景就翻车 | **10 个真实行业交付 + 30 张任务卡 + 100 个进阶任务 + 50 个问答** |
 
 <div align="center">
-  <img src="assets/showcase/book-preview-gallery.jpg" alt="《一本书入门和精通 Workbuddy》真书内页实拍画廊" width="100%" />
+  <img src="assets/showcase/book-preview-gallery.jpg" alt="《一本书入门和精通 WorkBuddy》真书内页实拍画廊" width="100%" />
 </div>
 
 ---
@@ -77,25 +77,27 @@ https://github.com/sixwei2025/workbuddy-from-zero-to-master
 - [第9章｜自由职业者与一人公司，AI 员工也要有岗位说明](chapters/10-第9章-自由职业者与一人公司，AI员工也要有岗位说明.md)
 - [第10章｜十个行业，不讲神话，只讲交付](chapters/11-第10章-十个行业，不讲神话，只讲交付.md)
 
-### 第二部分｜进阶方法与工具库（第 11 章 — 第 12 章、结语及附录 A — H）
+### 第二部分｜进阶方法与工具库（第 11 章 — 第 12 章、结语及附录 A — J）
 - [第11章｜WorkBuddy、Codex、Cursor、Trae 怎么选](chapters/12-第11章-WorkBuddy、Codex、Cursor、Trae怎么选.md)
 - [第12章｜失败、成本、安全与下一步](chapters/13-第12章-失败、成本、安全与下一步.md)
 - [结语｜真正稀缺的，不是会点按钮的人](chapters/14-结语-真正稀缺的，不是会点按钮的人.md)
 - [附录 A｜30 张可直接使用的任务卡](chapters/15-附录A-30张可直接使用的任务卡.md)
 - [附录 B｜WorkBuddy 使用前、执行中、交付后检查表](chapters/16-附录B-WorkBuddy使用前、执行中、交付后检查表.md)
-- [附录 C｜100 个 WorkBuddy 进阶任务](chapters/17-附录C-100个WorkBuddy进阶任务.md)
-- [附录 D｜20 个进阶实战练习](chapters/18-附录D-20个进阶实战练习.md)
-- [附录 E｜50 个常见问题](chapters/19-附录E-50个常见问题.md)
-- [附录 F｜12 份可复制模板](chapters/20-附录F-12份可复制模板.md)
-- [附录 G｜新手词典与结果验收表](chapters/21-附录G-新手词典与结果验收表.md)
-- [附录 H｜SkillHub 高质量 Skills 推荐](chapters/22-附录H-SkillHub高质量Skills推荐.md)
+- [附录 C｜Skill 选择、安装与自制指南](chapters/17-附录C-Skill选择、安装与自制指南.md)
+- [附录 D｜官方资料与 GitHub 延伸阅读](chapters/18-附录D-官方资料与GitHub延伸阅读.md)
+- [附录 E｜100 个 WorkBuddy 进阶任务](chapters/19-附录E-100个WorkBuddy进阶任务.md)
+- [附录 F｜20 个进阶实战练习](chapters/20-附录F-20个进阶实战练习.md)
+- [附录 G｜50 个常见问题](chapters/21-附录G-50个常见问题.md)
+- [附录 H｜12 份可复制模板](chapters/22-附录H-12份可复制模板.md)
+- [附录 I｜新手词典与结果验收表](chapters/23-附录I-新手词典与结果验收表.md)
+- [附录 J｜SkillHub 高质量 Skills 推荐](chapters/24-附录J-SkillHub高质量Skills推荐.md)
 
 ---
 
 ## 三、全书五阶实战路线图与随书工具箱
 
 <div align="center">
-  <img src="assets/showcase/pipeline-architecture.jpg" alt="《一本书入门和精通 Workbuddy》全书五阶实战路线图" width="100%" />
+  <img src="assets/showcase/pipeline-architecture.jpg" alt="《一本书入门和精通 WorkBuddy》全书五阶实战路线图" width="100%" />
 </div>
 
 随书为你准备了 3 份拿来即用的纯文本模板（位于 `templates/` 目录）：
@@ -112,10 +114,10 @@ workbuddy-from-zero-to-master/
 ├── README.md                              # 全书开源总览与在线目录索引
 ├── SKILL.md                               # 随书实战教练技能（支持 npx skills add 一键安装）
 ├── LICENSE                                # MIT 开源协议
-├── CHANGELOG.md                           # 版本更新日志（当前版本 v2.0.0 · 2026-12-05）
+├── CHANGELOG.md                           # 版本更新日志（当前版本 v2.1.0 · 2026-12-05）
 ├── book/
-│   └── 一本书入门和精通Workbuddy.pdf        # 132 页全彩图文完整电子书（出版修订版 v2.0）
-├── chapters/                              # 23 篇结构化 Markdown 章节（GitHub 直接在线读）
+│   └── 一本书入门和精通WorkBuddy.pdf        # 106 页全彩图文完整电子书（出版修订版 v2.1）
+├── chapters/                              # 25 篇结构化 Markdown 章节（GitHub 直接在线读）
 ├── templates/                             # 随书配套模板（任务卡 / 安全边界表 / 交付验收十问）
 └── assets/showcase/                       # 全书可视化展示横幅、路线图与内页实拍画廊
 ```
@@ -131,7 +133,7 @@ workbuddy-from-zero-to-master/
 
 | 分类 | 开源仓库 | 一句话定位 |
 | :--- | :--- | :--- |
-| **方法论与知识** | [**workbuddy-from-zero-to-master**](https://github.com/sixwei2025/workbuddy-from-zero-to-master) | **本书《一本书入门和精通 Workbuddy》全书开源（132 页 PDF + 23 篇章节 + 模板）** |
+| **方法论与知识** | [**workbuddy-from-zero-to-master**](https://github.com/sixwei2025/workbuddy-from-zero-to-master) | **本书《一本书入门和精通 WorkBuddy》全书开源（106 页 PDF + 25 篇章节 + 模板）** |
 | | [everyone-can-build-skills](https://github.com/sixwei2025/everyone-can-build-skills) | 《人人都能开发 Skill》85 页全彩图文全书免费开源（PDF + 28 篇在线章节） |
 | | [yuanliuwei-ai-skills](https://github.com/sixwei2025/yuanliuwei-ai-skills) | 一人 AI 公司实战方法论：PACT 72 小时验证器 + 10 大业务模块 |
 | | [book-skill](https://github.com/sixwei2025/book-skill) | 把整本书蒸馏成可执行的决策与工具框架 |

@@ -1,8 +1,8 @@
-# 附录 C｜100 个 WorkBuddy 进阶任务
+# 附录 E｜100 个 WorkBuddy 进阶任务
 
-> 摘自开源电子书《一本书入门和精通 Workbuddy》（袁六伟 著 · 出版修订版 v2.0）｜[返回全书目录](../README.md)
+> 摘自开源电子书《一本书入门和精通 WorkBuddy》（袁六伟 著 · 出版修订版 v2.0）｜[返回全书目录](../README.md)
 
-附录 C
+附录 E
 
 100 个 WorkBuddy 进阶任务
 
