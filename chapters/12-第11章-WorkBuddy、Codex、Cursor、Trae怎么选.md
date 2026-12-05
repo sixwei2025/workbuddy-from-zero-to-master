@@ -1,6 +1,6 @@
 # 第11章｜WorkBuddy、Codex、Cursor、Trae 怎么选
 
-> 摘自开源电子书《一本书入门和精通 Workbuddy》（袁六伟 著 · 出版修订版 v2.0）｜[返回全书目录](../README.md)
+> 摘自开源电子书《一本书入门和精通 WorkBuddy》（袁六伟 著 · 出版修订版 v2.0）｜[返回全书目录](../README.md)
 
 第十一章
 怎么选
